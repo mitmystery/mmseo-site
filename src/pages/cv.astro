@@ -1230,6 +1230,7 @@ const year = new Date().getFullYear();
     if (!input) return;
     if (input.value === PASS) {
       sessionStorage.setItem('cv_access', 'true');
+      document.cookie = 'cv_access=true; path=/; SameSite=Strict; max-age=3600';
       showCV();
     } else {
       if (error) error.style.display = 'block';
